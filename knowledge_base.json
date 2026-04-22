@@ -1,0 +1,39 @@
+{
+  "chunks": [
+    {
+      "id": "pricing_overview",
+      "title": "AutoStream Pricing Overview",
+      "content": "AutoStream offers two pricing plans: the Basic Plan at $29 per month and the Pro Plan at $79 per month. Both plans give access to our core automated video editing tools."
+    },
+    {
+      "id": "basic_plan",
+      "title": "Basic Plan",
+      "content": "AutoStream Basic Plan costs $29 per month. It supports up to 10 videos per month with a maximum export resolution of 720p. Designed for hobbyists, new creators, or anyone just getting started with content creation."
+    },
+    {
+      "id": "pro_plan",
+      "title": "Pro Plan",
+      "content": "AutoStream Pro Plan costs $79 per month. It offers unlimited video exports, 4K resolution output, and AI-powered automatic captions. Ideal for professional content creators who need high-quality output at scale."
+    },
+    {
+      "id": "refund_policy",
+      "title": "Refund Policy",
+      "content": "AutoStream does not issue refunds after 7 days from the date of purchase. If you are unsatisfied with the product, you must submit a refund request within the first 7 days of your subscription."
+    },
+    {
+      "id": "support_policy",
+      "title": "Customer Support",
+      "content": "24/7 live customer support is available exclusively on the Pro Plan. Basic Plan users receive email-only support during standard business hours (9 AM – 6 PM, Monday to Friday)."
+    },
+    {
+      "id": "plan_comparison",
+      "title": "Plan Feature Comparison",
+      "content": "Quick comparison — Basic ($29/month): 10 videos/month, 720p, email support. Pro ($79/month): unlimited videos, 4K resolution, AI captions, 24/7 live support. No refunds after 7 days on either plan."
+    },
+    {
+      "id": "product_overview",
+      "title": "About AutoStream",
+      "content": "AutoStream is a SaaS platform that provides AI-powered automated video editing tools for content creators on platforms like YouTube, Instagram, TikTok, and more. It automates tedious editing tasks so creators can focus on content."
+    }
+  ]
+}
